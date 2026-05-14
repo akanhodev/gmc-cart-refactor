@@ -1,0 +1,13 @@
+{
+  "name": "shopping-cart-refactor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Iterative refactoring of a messy shopping cart into clean, pattern-driven code.",
+  "scripts": {
+    "v0": "node iterations/v0_messy.js",
+    "v1": "node iterations/v1_extract_methods.js",
+    "v2": "node iterations/v2_modular.js",
+    "v3": "node iterations/v3_patterns.js",
+    "test": "node test/run.js"
+  }
+}
